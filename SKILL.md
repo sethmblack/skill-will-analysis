@@ -4,7 +4,7 @@ description: Trace any behavior, decision, or belief back to the blind, irration
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.5312
+  version: 1.0.5313
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - will-analysis
